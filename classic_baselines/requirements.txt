@@ -1,0 +1,6 @@
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.5
+scikit-learn>=1.2
+lightgbm            # optional but recommended; falls back to scikit-learn if missing
+# torch>=2.0         # only needed with --with_deep (LSTM / graph recurrent baselines)
